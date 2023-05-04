@@ -1,5 +1,7 @@
 Welcome to the automations wiki!
 
+# **Using API to update Google Sheets automatically**
+
 Use case: a clothing company has to update its stock on a Google Sheets manually, which causes problems of data entry, data veracity, loss of time and information, but also forecasting errors when sending orders. I have automated the import of stock data on a Google Sheets file, every day at 8am. 
 
 1) Here is the workflow:
