@@ -7,11 +7,11 @@ Welcome to my automations wiki!
 What I've done? 
 _I have automated the import of stock data on a Google Sheets file, every day at 8am. _
 
-## 1) Workflow:
+## 1) Workflow
 
 <img width="1288" alt="Capture d’écran 2023-05-04 à 13 28 08" src="https://user-images.githubusercontent.com/69139833/236193087-cdd393f3-6b4a-47d7-a5a8-1de00dac1d7d.png">
 
-## 2) Result: 
+## 2) Result 
 
 <img width="1438" alt="Capture d’écran 2023-05-04 à 13 28 57" src="https://user-images.githubusercontent.com/69139833/236193104-da79e8af-9ae0-481a-adbc-bdfa527d4d77.png">
 
