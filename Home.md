@@ -1,4 +1,4 @@
-Welcome to the automations wiki!
+Welcome to my automations wiki!
 
 # **Using API to update Google Sheets automatically**
 
